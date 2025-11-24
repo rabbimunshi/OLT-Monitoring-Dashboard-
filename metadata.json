@@ -1,0 +1,7 @@
+{
+  "name": "OLT Monitoring Dashboard",
+  "description": "A React web application for monitoring Optical Line Terminals (OLTs) and their connected Optical Network Units (ONUs). Provides real-time status, port details, and simulated alarm logs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

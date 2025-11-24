@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLT Monitoring Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <!-- Google Maps JavaScript API -->
+    <!-- IMPORTANT: Replace 'YOUR_API_KEY_HERE' with your actual Google Maps API Key. -->
+    <!-- You can obtain an API key from the Google Cloud Console: https://console.cloud.google.com/apis/credentials -->
+    <!-- Ensure the Maps JavaScript API is enabled in your Google Cloud Project. -->
+    <!-- The map will not function correctly without a valid, enabled API key. -->
+    <script
+      async
+      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE&callback=initMap&libraries=marker&v=beta"
+    ></script>
+</body>
+</html>
